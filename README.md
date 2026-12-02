@@ -26,10 +26,6 @@
 ![Kiro](https://img.shields.io/badge/-Kiro-0D1117?style=for-the-badge&logoColor=white&labelColor=0D1117)&nbsp;
 ![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
 
-### Ferramentas de IA & Assistentes:
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2&labelColor=0D1117)&nbsp;
- 
-
 ### Estudando no momento:
 ![Fuzzy Logic](https://img.shields.io/badge/-L%C3%B3gica%20Fuzzy-0D1117?style=for-the-badge&logoColor=white&labelColor=0D1117)&nbsp;
 
